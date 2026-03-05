@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;600;700&display=swap');
+
+:root {
+    --pomo-paper: #fff7cf;
+    --pomo-ink: #081123;
+    --pomo-cyan: #2dd9ff;
+    --pomo-pink: #ff3fae;
+    --pomo-yellow: #ffe15c;
+    --pomo-lime: #c8ff44;
+    --pomo-orange: #ff8a3c;
+    --pomo-panel: #fffdf2;
+    --pomo-shadow: #081123;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    min-height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Space Grotesk', 'Trebuchet MS', sans-serif;
+    color: var(--pomo-ink);
+    background:
+        radial-gradient(circle at 15% 20%, var(--pomo-cyan) 0 9%, transparent 9.5%),
+        radial-gradient(circle at 86% 18%, var(--pomo-pink) 0 10%, transparent 10.5%),
+        radial-gradient(circle at 70% 80%, var(--pomo-lime) 0 12%, transparent 12.5%),
+        linear-gradient(140deg, #fffad9 0%, #ffe8bb 50%, #fff4de 100%);
+    background-attachment: fixed;
+}
+
+button {
+    font: inherit;
+}
